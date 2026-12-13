@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send a message to Your Name.">
+  <title>Contact | Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <p class="brand">Your Name</p>
+    <nav aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Contact me</h1>
+    <p>All fields are required. You can also email <a href="mailto:you@example.com">you@example.com</a>.</p>
+    <form id="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+      <p class="error" id="name-error"></p>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+      <p class="error" id="email-error"></p>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required aria-describedby="message-error"></textarea>
+      <p class="error" id="message-error"></p>
+      <button class="button" type="submit">Open in email app</button>
+    </form>
+    <p id="status" role="status"></p>
+  </main>
+  <footer>
+    <p><small>&copy; 2026 Your Name</small></p>
+  </footer>
+  <script src="contact.js"></script>
+</body>
+</html>
